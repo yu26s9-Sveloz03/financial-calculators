@@ -2,7 +2,7 @@ package com.pluralsight;
 
 import java.util.Scanner;
 
-public class FinancialCalculators {
+public class MortgageCalculator {
     static void main() {
         Scanner scanner = new Scanner(System.in);
 
